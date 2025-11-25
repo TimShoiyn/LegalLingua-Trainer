@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="kk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LegalLingua Trainer · Ailana Shoyynbek</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <strong>LegalLingua Trainer</strong>
+        <span class="tag" data-i18n="uni_tag">Шойынбек Айлана · [ЖОО атауы]</span>
+      </div>
+      <nav class="nav">
+        <a href="#trainer" data-i18n="nav_trainer">Тренажер</a>
+        <a href="#institution" data-i18n="nav_university">Университет</a>
+        <a href="#stages" data-i18n="nav_stages">Этаптар</a>
+        <a href="#progress" data-i18n="nav_progress">Прогресс</a>
+      </nav>
+      <div class="controls">
+        <label for="lang-switch" data-i18n="label_language">Language:</label>
+        <select id="lang-switch">
+          <option value="kk">Қаз</option>
+          <option value="ru">Рус</option>
+          <option value="en">Eng</option>
+        </select>
+        <button id="reset-progress" data-i18n="btn_reset">↺ Reset progress</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="trainer">
+        <div class="hero-copy">
+          <p data-i18n="eyebrow">Магистрлік диссертация тақырыбы</p>
+          <h1 data-i18n="title">
+            Цифрлық білім ресурстары арқылы заңгер студенттердің шетел тілдік коммуникативтік құзыреттілігін қалыптастыру
+          </h1>
+          <p class="subtitle" data-i18n="subtitle">
+            4 кезеңді әдістемелік модельге негізделген интерактивті тренажер. Flashcards, moot court, memo, negotiation —
+            барлығы бір жерде.
+          </p>
+          <div class="hero-actions">
+            <a href="#stages" class="btn primary" data-i18n="cta_start">Жаттығуларға өту</a>
+            <a href="#institution" class="btn ghost" data-i18n="cta_university">Университет</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>12</strong>
+              <span data-i18n="stat_tasks">тапсырма</span>
+            </div>
+            <div>
+              <strong>4</strong>
+              <span data-i18n="stat_stages">кезең</span>
+            </div>
+            <div>
+              <strong>3</strong>
+              <span data-i18n="stat_languages">тіл</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img
+            src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80"
+            alt="Legal research desk"
+          />
+          <div class="glass-card">
+            <p data-i18n="glass_caption">ЦОР + кәсіби дискурс</p>
+            <small data-i18n="glass_detail">LexisNexis · Zoom Moot Court · Quizlet</small>
+          </div>
+        </div>
+      </section>
+
+      <section id="institution" class="section accent">
+        <div class="institution">
+          <p data-i18n="inst_ministry">
+            ҚАЗАҚСТАН РЕСПУБЛИКАСЫ ҒЫЛЫМ ЖӘНЕ ЖОҒАРЫ БІЛІМ МИНИСТРЛІГІ
+          </p>
+          <p data-i18n="inst_university">
+            «АБЫЛАЙ ХАН АТЫНДАҒЫ ҚАЗАҚ ХАЛЫҚАРАЛЫҚ ҚАТЫНАСТАР ЖӘНЕ ӘЛЕМ ТІЛДЕРІ УНИВЕРСИТЕТІ» АҚ
+          </p>
+          <p data-i18n="inst_department">ЖОҒАРЫ ОҚУ ОРЫНЫНАН КЕЙІНГІ БІЛІМ БЕРУ БАСҚАРМАСЫ</p>
+          <p data-i18n="inst_program">
+            Білім беру бағдарламасы: 7М01711-Шетел тілі педагогтерін даярлау (ғылыми-педагогикалық бағыт)
+          </p>
+          <div class="inst-meta">
+            <div>
+              <strong data-i18n="inst_author_label">Орындаушы:</strong>
+              <p data-i18n="inst_author_name">Шойынбек Айлана</p>
+            </div>
+            <div>
+              <strong data-i18n="inst_supervisor_label">Ғылыми жетекші:</strong>
+              <p data-i18n="inst_supervisor_name">PhD., қауым. профессор Касымбекова М.А.</p>
+            </div>
+            <div>
+              <strong data-i18n="inst_city_label">Қала / жыл:</strong>
+              <p data-i18n="inst_city_name">Алматы, 2025</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="stages" class="section">
+        <h2 data-i18n="stages_title">4 кезең — 12 тапсырма</h2>
+        <p data-i18n="stages_desc">Әр кезең диссертациядағы модельге сәйкес келеді.</p>
+        <div class="stage-grid">
+          <article class="stage-card">
+            <span class="stage-icon">📚</span>
+            <p class="badge">Stage 1</p>
+            <h3 data-i18n="stage1_title">Ақпараттық-аккумулятивтік</h3>
+            <p data-i18n="stage1_desc">Терминология, matching, micro reading.</p>
+            <button class="btn small" data-target="#stage1" data-i18n="open">Ашу</button>
+          </article>
+          <article class="stage-card">
+            <span class="stage-icon">🧠</span>
+            <p class="badge">Stage 2</p>
+            <h3 data-i18n="stage2_title">Контекстік-коммуникативтік</h3>
+            <p data-i18n="stage2_desc">Кейстер, дискурс құрылымы, контракт связки.</p>
+            <button class="btn small" data-target="#stage2" data-i18n="open">Ашу</button>
+          </article>
+          <article class="stage-card">
+            <span class="stage-icon">⚖️</span>
+            <p class="badge">Stage 3</p>
+            <h3 data-i18n="stage3_title">Құзыреттілік-кәсіби</h3>
+            <p data-i18n="stage3_desc">Moot court, legal memo, negotiation simulator.</p>
+            <button class="btn small" data-target="#stage3" data-i18n="open">Ашу</button>
+          </article>
+          <article class="stage-card">
+            <span class="stage-icon">🌱</span>
+            <p class="badge">Stage 4</p>
+            <h3 data-i18n="stage4_title">Автономды-рефлексивтік</h3>
+            <p data-i18n="stage4_desc">Self-assessment, error log, portfolio builder.</p>
+            <button class="btn small" data-target="#stage4" data-i18n="open">Ашу</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="progress">
+        <h2 data-i18n="progress_title">Sub-competence Progress</h2>
+        <p data-i18n="progress_desc">Әр субқұзыреттің дамуын Level 1-ден Level 4-ке дейін қарап, қай жерде тұрғаныңызды бағалаңыз.</p>
+        <div class="progress-grid">
+          <article class="progress-card" data-comp="lexical">
+            <div class="progress-header">
+              <span>Legal Vocabulary</span>
+              <small data-i18n="progress_levels">Level 1 → Level 4</small>
+            </div>
+            <div class="progress-track">
+              <div class="progress-dot" data-stage="1">
+                <span>1</span>
+                <p>recognition</p>
+              </div>
+              <div class="progress-dot" data-stage="2">
+                <span>2</span>
+                <p>controlled use</p>
+              </div>
+              <div class="progress-dot" data-stage="3">
+                <span>3</span>
+                <p>free use</p>
+              </div>
+              <div class="progress-dot" data-stage="4">
+                <span>4</span>
+                <p>context precision</p>
+              </div>
+            </div>
+          </article>
+          <article class="progress-card" data-comp="reading">
+            <div class="progress-header">
+              <span>Legal Reading</span>
+              <small>simple clauses → interpretation mastery</small>
+            </div>
+            <div class="progress-track">
+              <div class="progress-dot" data-stage="1"><span>1</span><p>simple clauses</p></div>
+              <div class="progress-dot" data-stage="2"><span>2</span><p>complex treaties</p></div>
+              <div class="progress-dot" data-stage="3"><span>3</span><p>ambiguity handling</p></div>
+              <div class="progress-dot" data-stage="4"><span>4</span><p>interpretation mastery</p></div>
+            </div>
+          </article>
+          <article class="progress-card" data-comp="writing">
+            <div class="progress-header">
+              <span>Legal Writing</span>
+              <small>basic structure → persuasive writing</small>
+            </div>
+            <div class="progress-track">
+              <div class="progress-dot" data-stage="1"><span>1</span><p>basic structure</p></div>
+              <div class="progress-dot" data-stage="2"><span>2</span><p>briefs</p></div>
+              <div class="progress-dot" data-stage="3"><span>3</span><p>memos</p></div>
+              <div class="progress-dot" data-stage="4"><span>4</span><p>persuasive writing</p></div>
+            </div>
+          </article>
+          <article class="progress-card" data-comp="speaking">
+            <div class="progress-header">
+              <span>Legal Speaking</span>
+              <small>simple answers → litigation-grade arguments</small>
+            </div>
+            <div class="progress-track">
+              <div class="progress-dot" data-stage="1"><span>1</span><p>simple answers</p></div>
+              <div class="progress-dot" data-stage="2"><span>2</span><p>structured arguments</p></div>
+              <div class="progress-dot" data-stage="3"><span>3</span><p>negotiations</p></div>
+              <div class="progress-dot" data-stage="4"><span>4</span><p>litigation-grade</p></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Stage 1 -->
+      <section id="stage1" class="section panel">
+        <div class="panel-header">
+          <h2>Stage 1 · Flashcards / Matching / Micro Reading</h2>
+          <p data-i18n="stage1_long">
+            Терминдермен жұмыс, анықтамаларды сәйкестендіру және қысқа оқу тапсырмасы арқылы лексикалық субқұзырет.
+          </p>
+        </div>
+
+        <div class="task">
+          <h3>Task 1 · Flashcards: Legal Terms</h3>
+          <p data-i18n="task1_desc">Карточканы ашып, дұрыс анықтаманы таңдаңыз. Өз мысалыңызды жазыңыз.</p>
+          <div id="flashcard">
+            <p class="term"></p>
+            <div class="options"></div>
+            <textarea id="flashcard-example" data-i18n-placeholder="flash_example_placeholder" placeholder="Example sentence / Мысал жазыңыз"></textarea>
+            <div class="task-actions">
+              <button type="button" id="flash-prev" class="secondary">◀</button>
+              <button type="button" id="flash-check">Check</button>
+              <button type="button" id="flash-next" class="secondary">▶</button>
+            </div>
+            <p id="flash-feedback"></p>
+          </div>
+        </div>
+
+        <div class="task">
+          <h3>Task 2 · Matching: Term → Definition → Case</h3>
+          <p data-i18n="task2_desc">Әр терминге сәйкес анықтама мен мысалды таңдаңыз.</p>
+          <div id="matching"></div>
+          <button type="button" id="matching-check">Check answers</button>
+          <p id="matching-feedback"></p>
+        </div>
+
+        <div class="task">
+          <h3>Task 3 · Micro Reading (Vienna Convention)</h3>
+          <p>“A treaty shall be interpreted in good faith in accordance with the ordinary meaning of the terms.”</p>
+          <form id="micro-reading">
+            <label>1. “In good faith” означает:</label>
+            <select name="q1" data-i18n-placeholder="micro_q1_placeholder">
+              <option value="">—</option>
+              <option value="honesty">Добросовестность / адал ниет</option>
+              <option value="strict">Строго формально</option>
+            </select>
+            <label>2. “Ordinary meaning” аудармасы:</label>
+            <select name="q2" data-i18n-placeholder="micro_q2_placeholder">
+              <option value="">—</option>
+              <option value="usual">Әдеттегі мағына</option>
+              <option value="hidden">Жасырын мағына</option>
+            </select>
+            <label>3. Өз мысалыңызды жазыңыз:</label>
+            <textarea name="q3" data-i18n-placeholder="micro_q3_placeholder" placeholder="Example..."></textarea>
+            <button type="submit">Submit</button>
+          </form>
+          <p id="micro-feedback"></p>
+        </div>
+      </section>
+
+      <!-- Stage 2 -->
+      <section id="stage2" class="section panel">
+        <div class="panel-header">
+          <h2>Stage 2 · Case & Discourse Lab</h2>
+          <p>Контекстік дағдылар: келісімдерді талдау, құрылымды анықтау, контракт тілін қолдану.</p>
+        </div>
+
+        <div class="task">
+          <h3>Task 4 · Case Lab: Interpret the Clause</h3>
+          <p>“Payment shall be made within a reasonable time.”</p>
+          <form id="case-lab">
+            <label>1. Дұрыс интерпретация:</label>
+            <select name="q1" data-i18n-placeholder="case_q1_placeholder">
+              <option value="">—</option>
+              <option value="practice">Based on usual commercial practice</option>
+              <option value="instant">Immediately (within 24h)</option>
+            </select>
+            <label>2. Неоднозначные слова:</label>
+            <div class="choice-chips" id="case-ambiguous">
+              <label class="chip"><input type="checkbox" name="ambiguous" value="reasonable" />reasonable</label>
+              <label class="chip"><input type="checkbox" name="ambiguous" value="time" />time</label>
+            </div>
+            <small class="helper-text">Бірнеше түсіндірмесі бар сөздерді белгілеңіз.</small>
+            <label>3. Перепишите фразу:</label>
+            <textarea name="rewrite" data-i18n-placeholder="case_rewrite_placeholder" placeholder="e.g. Payment shall be made within 10 banking days..."></textarea>
+            <small class="helper-text">Нақты мерзім мен өлшем бірлігін көрсетіңіз (мысалы, 5 business days).</small>
+            <button type="submit">Submit</button>
+          </form>
+          <div id="case-feedback" class="feedback-card" aria-live="polite"></div>
+        </div>
+
+        <div class="task">
+          <h3>Task 5 · Identify Logical Structure</h3>
+          <p>Перетяните блоктарды дұрыс ретке қойыңыз.</p>
+          <div id="structure-list" class="sortable">
+            <div class="item" data-id="facts">FACTS: background of the dispute</div>
+            <div class="item" data-id="issue">ISSUE: legal question</div>
+            <div class="item" data-id="rule">RULE: governing principle</div>
+            <div class="item" data-id="analysis">ANALYSIS: apply rule to facts</div>
+            <div class="item" data-id="conclusion">CONCLUSION: final holding</div>
+          </div>
+          <button type="button" id="structure-check">Check order</button>
+          <p id="structure-feedback"></p>
+        </div>
+
+        <div class="task">
+          <h3>Task 6 · Contract Connectors</h3>
+          <p>Дұрыс связкаларды таңдап, мини-договор құрастырыңыз.</p>
+          <div id="connectors" class="connector-grid"></div>
+          <div id="contract-preview" class="contract-preview"></div>
+          <button type="button" id="connector-check">Check</button>
+          <p id="connector-feedback"></p>
+        </div>
+      </section>
+
+      <!-- Stage 3 -->
+      <section id="stage3" class="section panel">
+        <div class="panel-header">
+          <h2>Stage 3 · Professional Competence</h2>
+          <p>Moot court, legal memo, negotiation тренажері.</p>
+        </div>
+
+        <div class="task">
+          <h3>Task 7 · Moot Court Simulation</h3>
+          <p>“Breach of contract” бойынша рөл таңдаңыз және 3 аргумент жазыңыз.</p>
+          <form id="moot-form">
+            <label>Role:</label>
+            <select name="role" id="moot-role">
+              <option value="claimant">Claimant</option>
+              <option value="respondent">Respondent</option>
+              <option value="judge">Judge</option>
+            </select>
+            <textarea name="arguments" id="moot-arguments" data-i18n-placeholder="moot_placeholder" placeholder="Write 2-3 arguments..."></textarea>
+            <div class="task-actions">
+              <button type="button" id="moot-check">Check</button>
+              <button type="submit" id="moot-submit">Submit</button>
+            </div>
+          </form>
+          <div id="moot-feedback" class="feedback-card"></div>
+        </div>
+
+        <div class="task">
+          <h3>Task 8 · Legal Memo Writer</h3>
+          <form id="memo-form">
+            <label>ISSUE</label>
+            <textarea name="issue" data-i18n-placeholder="memo_issue"></textarea>
+            <label>RULE</label>
+            <textarea name="rule" data-i18n-placeholder="memo_rule"></textarea>
+            <label>ANALYSIS</label>
+            <textarea name="analysis" data-i18n-placeholder="memo_analysis"></textarea>
+            <label>CONCLUSION</label>
+            <textarea name="conclusion" data-i18n-placeholder="memo_conclusion"></textarea>
+            <button>Evaluate</button>
+          </form>
+          <p id="memo-feedback"></p>
+        </div>
+
+        <div class="task">
+          <h3>Task 9 · Negotiation Simulator</h3>
+          <p>Фразаларды таңдаңыз және өз репликаңызды қосыңыз.</p>
+          <div id="negotiation"></div>
+          <textarea id="negotiation-custom" data-i18n-placeholder="negotiation_placeholder" placeholder="Custom line..."></textarea>
+          <button type="button" id="negotiation-check">Check tone</button>
+          <p id="negotiation-feedback"></p>
+        </div>
+      </section>
+
+      <!-- Stage 4 -->
+      <section id="stage4" class="section panel">
+        <div class="panel-header">
+          <h2>Stage 4 · Reflection & Portfolio</h2>
+          <p>Self-assessment, error tracking, портфолио экспорт.</p>
+        </div>
+
+        <div class="task">
+          <h3>Task 10 · Self-Assessment</h3>
+          <form id="self-form">
+            <label data-i18n="self_difficult_label">Қиын болған тапсырмалар:</label>
+            <textarea name="difficult" data-i18n-placeholder="self_difficult_placeholder"></textarea>
+            <label data-i18n="self_terms_label">Әлі де түсініксіз терминдер:</label>
+            <textarea name="terms" data-i18n-placeholder="self_terms_placeholder"></textarea>
+            <label data-i18n="self_context_label">Қай жағдайда қиналар едіңіз?</label>
+            <textarea name="context" data-i18n-placeholder="self_context_placeholder"></textarea>
+            <button>Generate plan</button>
+          </form>
+          <p id="self-feedback"></p>
+        </div>
+
+        <div class="task">
+          <h3>Task 11 · Error-Tracking Log</h3>
+          <p class="helper-text">
+            Жиі қайталанатын қателерді бірден тіркеп, өзіңіз үшін нақты кеңес жазыңыз. / Логируйте ошибки сразу
+            после задания и фиксируйте, как исправить.
+          </p>
+          <div class="error-toolbar">
+            <div id="error-summary" class="error-summary">
+              <span data-role="total">0 issues logged</span>
+              <span data-role="resolved">0 fixed</span>
+              <span data-role="critical">0 critical pending</span>
+            </div>
+            <div class="error-toolbar-actions">
+              <button type="button" class="ghost" id="clear-error-log">Reset log</button>
+              <button type="button" id="add-error" data-i18n="add_row">Add row</button>
+            </div>
+          </div>
+          <table id="error-table">
+            <thead>
+              <tr>
+                <th>Type</th>
+                <th>Example</th>
+                <th>Recommendation</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+          <p class="helper-text">
+            Goal: кемінде 3 жазба + 1 түзетілген қатені белгілеңіз. / Aim for at least 3 entries and mark one as fixed.
+          </p>
+        </div>
+
+        <div class="task" id="portfolio">
+          <h3>Task 12 · Portfolio Builder</h3>
+          <p data-i18n="portfolio_desc">Жиналған нәтижелер бойынша PDF/JSON экспорт.</p>
+          <div class="portfolio-stats">
+            <div>
+              <p>Total tasks completed</p>
+              <strong id="stat-completed">0</strong>
+            </div>
+            <div>
+              <p>Average score</p>
+              <strong id="stat-score">0%</strong>
+            </div>
+          </div>
+          <div class="portfolio-actions">
+            <button type="button" id="export-json">Export JSON</button>
+            <button type="button" id="export-pdf">Export PDF</button>
+          </div>
+          <p id="portfolio-status" class="helper-text" aria-live="polite"></p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <p>© 2025 Шойынбек Айлана · Магистрлік диссертация тренажері · GitHub Pages ready</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+
